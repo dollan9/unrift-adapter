@@ -85,7 +85,7 @@ All endpoints below are under `/api/v1`.
 | Method | Path | Notes |
 | --- | --- | --- |
 | GET | `/health` | `connected`/`degraded`, capabilities |
-| GET | `/overview?date=YYYY-MM-DD` | metrics from observable storage/backup data only |
+| GET | `/overview?date=YYYY-MM-DD` | metrics from observable storage/backup data only; `completed` counts completed backups that day; project/agent/activity/knowledge feeds are empty because the adapter has no source for them |
 | GET | `/storage/summary` | usage, categories, capacity |
 | GET | `/storage/list` | cursor pagination, search, sort, dirs-first by name |
 | HEAD | `/storage/download` | `x-unrift-object-size`, `x-checksum-sha256` |
