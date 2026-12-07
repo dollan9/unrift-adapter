@@ -1,0 +1,22 @@
+services:
+  unrift-adapter:
+    build: .
+    image: unrift-adapter:local
+    restart: unless-stopped
+    init: true
+    env_file:
+      - .env
+    ports:
+      - "8787:8787"
+    volumes:
+      - unrift-adapter-data:/var/lib/unrift-adapter
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  unrift-adapter-data:

@@ -1,0 +1,29 @@
+{
+  "name": "unrift-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference Unrift adapter backend: protocol v1.0 over HiDrive or local storage",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/src/server.js",
+    "dev": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "backup": "tsx src/cli.ts backup",
+    "verify": "tsx src/cli.ts verify",
+    "restore": "tsx src/cli.ts restore",
+    "list-backups": "tsx src/cli.ts list-backups",
+    "policy": "tsx src/cli.ts policy"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

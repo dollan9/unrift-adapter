@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.log
+data/
+backups/
+restore/
+state/
+.unrift/
+test-results/
+*.tsbuildinfo
